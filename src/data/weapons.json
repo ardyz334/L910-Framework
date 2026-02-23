@@ -1,0 +1,40 @@
+{
+  "weapons": [
+    {
+      "id": "w1a2b3c4d-1111-2222-3333-444455556666",
+      "name": "Автомат АК-74",
+      "type": "огнестрельное",
+      "caliber": "5.45x39 мм",
+      "isAutomatic": true,
+      "magazineCapacity": 30,
+      "manufacturer": "Ижевский машиностроительный завод",
+      "yearIntroduced": 1974,
+      "ammunition": ["5.45x39 мм", "7Н10"],
+      "serviceDate": "1974-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "w2b3c4d5e-2222-3333-4444-555566667777",
+      "name": "Танк Т-72",
+      "type": "бронетехника",
+      "caliber": "125 мм",
+      "isAutomatic": false,
+      "magazineCapacity": 1,
+      "manufacturer": "Уралвагонзавод",
+      "yearIntroduced": 1973,
+      "ammunition": ["осколочно-фугасный", "кумулятивный", "бронебойный"],
+      "serviceDate": "1973-08-01T00:00:00.000Z"
+    },
+    {
+      "id": "w3c4d5e6f-3333-4444-5555-666677778888",
+      "name": "Гаубица Д-30",
+      "type": "артиллерия",
+      "caliber": "122 мм",
+      "isAutomatic": false,
+      "magazineCapacity": 1,
+      "manufacturer": "Завод №9",
+      "yearIntroduced": 1960,
+      "ammunition": ["осколочно-фугасный 122 мм", "дымовой"],
+      "serviceDate": "1960-05-01T00:00:00.000Z"
+    }
+  ]
+}
